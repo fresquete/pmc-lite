@@ -26,4 +26,4 @@ This is a controlled public disclosure.
 The complete framework is legally registered and protected.
 
 ## Author
-Salvador de la Varga Sánchez
+Salvador de la Varga  Sánchez
